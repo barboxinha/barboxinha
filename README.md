@@ -1,4 +1,4 @@
-## Well Hello there 👋
+## Hello! 👋
 
 My name is Marco Barboza. 
 
@@ -14,7 +14,7 @@ I'm an Architect and Designer (of buildings) turned Software Engineer who is pas
 
 ## Tech I Have Used
 
-#### Plenty
+#### Familiar
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB.svg?&style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/CSHARP-512BD4.svg?&style=for-the-badge&logo=csharp&logoColor=white)
@@ -34,7 +34,7 @@ I'm an Architect and Designer (of buildings) turned Software Engineer who is pas
 ![GRAPHQL](https://img.shields.io/badge/GRAPHQL-E10098.svg?&style=for-the-badge&logo=graphql&logoColor=white)
 ![Postgres](https://img.shields.io/badge/POSTGRES-316192.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
 
-#### Some
+#### Not So Much...
 
 ![SQLite](https://img.shields.io/badge/SQLITE-003B57.svg?&style=for-the-badge&logo=sqlite&logoColor=white)
 ![babel](https://img.shields.io/badge/babel-F9DC3E.svg?style=for-the-badge&logo=babel&logoColor=black)
